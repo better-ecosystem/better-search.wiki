@@ -12,7 +12,7 @@ By customizing it, you can:
 
 run these command to create a config dir with a `openers.toml`
 
-```
+```zsh
 mkdir -p ~/.config/search
 touch ~/.config/search/openers.toml
 ```
@@ -23,7 +23,7 @@ touch ~/.config/search/openers.toml
 
 Specifies the folders where .desktop files are searched for launching GUI apps.
 
-```
+```ini
 [app_dirs]
 paths = [
   "/usr/share/applications",
@@ -35,7 +35,7 @@ paths = [
 
 Maps file extensions to commands used to open them.
 
-```
+```ini
 [openers]
 png = "imv {file}"
 jpg = "imv {file}"
@@ -46,17 +46,16 @@ mp4 = "mpv {file}"
 ## Example
 - Heres a copypastable example config for you
 
-```
+```ini
 [openers]
 png = "imv {file}"
 jpg = "imv {file}"
-pdf = "firefoxr {file}"
+pdf = "firefoxe {file}"
 mp4 = "mpv {file}"
 
 [app_dirs]
 paths = [
-  "/usr/share/applications",
-  "~/.local/share/applications"
+  "/usr/share/applications" # you can add more with a ","
 ]
 ```
 
