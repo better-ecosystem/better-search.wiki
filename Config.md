@@ -26,6 +26,7 @@ Specifies the folders where .desktop files are searched for launching GUI apps.
 ```ini
 [app_dirs]
 paths = [
+  # make sure both the directories exist or app wont work
   "/usr/share/applications",
   "~/.local/share/applications"
 ]
@@ -48,6 +49,7 @@ mp4 = "mpv {file}"
 
 ```ini
 [openers]
+# dont change "{file}"
 png = "imv {file}"
 jpg = "imv {file}"
 pdf = "firefoxe {file}"
